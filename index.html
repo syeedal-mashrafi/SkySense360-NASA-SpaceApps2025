@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>SkySense 360 — NASA Space Apps 2025</title>
+  <meta name="description" content="AI-powered NASA data platform for predicting cleaner, safer skies."/>
+  <link rel="icon" href="skysense360_thumbnail.png"/>
+  <style>
+    :root{--deep:#07173F;--electric:#0042A6;--rocket:#E43700;--text:#fff;--muted:#a8b3cf;--accent:#EAFE07;}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--text);
+         background:linear-gradient(45deg,var(--electric),var(--deep));}
+    .wrap{max-width:1100px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .logos img{height:56px;margin-left:12px}
+    h1{margin:.25rem 0 0 0;font-weight:800}
+    h2{margin:1.25rem 0 .5rem}
+    p{line-height:1.6}
+    .tag{color:var(--accent);font-weight:700}
+    .card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+          border-radius:16px;padding:16px;margin:16px 0}
+    .divider{height:2px;background:var(--rocket);opacity:.75;margin:24px 0;border-radius:2px}
+    a.btn{display:inline-block;background:var(--rocket);color:#fff;text-decoration:none;font-weight:700;
+          padding:10px 16px;border-radius:12px}
+    .thumb{border-radius:12px;border:1px solid rgba(255,255,255,.25);max-width:100%;height:auto}
+    footer{color:var(--muted);text-align:center;margin:32px 0 8px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="tag">NASA Space Apps 2025 — The World Needs Your Ideas</div>
+        <h1>SkySense 360</h1>
+        <div>Transforming Space Data into Earth Solutions</div>
+      </div>
+      <div class="logos">
+        <!-- optional logos
+        <img src="skysense360_logo.png" alt="SkySense 360"/>
+        <img src="spaceapps_logo.png" alt="NASA Space Apps 2025"/>
+        -->
+      </div>
+    </header>
+
+    <div class="divider"></div>
+
+    <section class="card">
+      <h2>Presentation</h2>
+      <p>Download the NASA-style judging deck or open it in Google Slides.</p>
+      <p><a class="btn" href="SkySense360_NASA_Presentation_Final.pptx">Download .pptx</a></p>
+      <img class="thumb" src="skysense360_thumbnail.png" alt="SkySense 360 NASA Presentation Thumbnail"/>
+    </section>
+
+    <section class="card">
+      <h2>AI Video Demo</h2>
+      <p><em>Coming soon:</em> a 30–45 second narrated demo showcasing the AI pipeline and dashboard.</p>
+    </section>
+
+    <section class="card">
+      <h2>What it Does</h2>
+      <p><strong>SkySense 360</strong> converts NASA Earth observation data into real-time air-quality insights. Using MODIS, AIRS, and OMI,
+      our AI forecasts trends and visualizes patterns in a clean web dashboard for researchers, policymakers, and communities.</p>
+      <ul>
+        <li><b>Data:</b> NASA EarthData (MODIS, AIRS, OMI), NOAA GFS, ESA CAMS</li>
+        <li><b>AI:</b> TensorFlow / scikit-learn forecasting (AQI-like index)</li>
+        <li><b>Viz:</b> Plotly Dash + Mapbox</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Links</h2>
+      <ul>
+        <li><a href="https://github.com/syeedal-mashrafi/SkySense360-NASA-SpaceApps2025" target="_blank">GitHub Repository</a></li>
+        <li><a href="SkySense360_NASA_Presentation_Final.pptx" target="_blank">Download Presentation (.pptx)</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>Syeed Al Mashrafi · <a href="mailto:syeedalmashrafi@gmail.com">syeedalmashrafi@gmail.com</a> ·
+         <a href="https://www.linkedin.com/in/syeedmashrafi" target="_blank">@syeedmashrafi</a></p>
+    </section>
+
+    <footer>Presented at NASA Space Apps Challenge 2025 • © SkySense 360</footer>
+  </div>
+</body>
+</html>
